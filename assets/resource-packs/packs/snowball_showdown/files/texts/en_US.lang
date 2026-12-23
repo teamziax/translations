@@ -1,1 +1,8 @@
 pack.name=Snowball Showdown
+snowballshowdown.start.pickteam=Choose Your Team
+snowballshowdown.start.capenote=All capes are available, regardless of your team
+snowballshowdown.start.chooseteam=CHOOSE TEAM
+snowballshowdown.start.captain=Captain
+snowballshowdown.teams.greenname=Frozen Frostbites
+snowballshowdown.teams.redname=Frosty Foxes
+snowballshowdown.teams.bluename=Arctic Allays
